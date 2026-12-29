@@ -114,23 +114,37 @@ Her iki algoritma da aynı `ProblemModel.evaluateSolution` fonksiyonunu kullanı
 
 ---
 
-## 📊 5. Deneysel Sonuçlar ve Görsel Çıktılar
+## 🖥️ 5. Uygulama Arayüzü Ekran Görüntüleri
+
+Çalışan Streamlit uygulamasından alınan örnek ekran görüntüleri (`Isparta → İstanbul`, `60 kWh`, `%80` başlangıç şarjı):
+
+### Harita, KPI Özeti ve Güzergah Seçimi
+
+![VoltRoute Arayüz - Harita ve Özet Kartları](docs/images/appMap.jpg)
+
+### SOC Testere Dişi Grafiği, Yakınsama Eğrisi ve Performans Tabloları
+
+![VoltRoute Arayüz - Grafikler ve Karşılaştırma Tabloları](docs/images/appCharts.png)
+
+---
+
+## 📊 6. Deneysel Sonuçlar ve Görsel Çıktılar
 
 Aşağıdaki tüm grafikler ve tablo değerleri doğrudan proje kodunun çalıştırılmasıyla üretilmiştir.
 
 **Ortak Test Parametreleri:** Batarya `60 kWh`, Başlangıç SOC `%80`, Tüketim `18 kWh / 100 km`, Hız `100 km/sa`, Popülasyon/Sürü `60`, İterasyon `120`, Seed `42`.
 
-### 5.1. SOC Testere Dişi Grafiği (Kısmi Şarj Davranışı)
+### 6.1. SOC Testere Dişi Grafiği (Kısmi Şarj Davranışı)
 
 Her iki algoritmanın da bataryayı `%10` alt sınırının üzerinde tuttuğu ve `%80` CC-CV eşiğini aşmadan optimum kısmi şarj kararları aldığı görülmektedir:
 
 ![SOC Testere Dişi Grafiği - İzmir Ankara](docs/images/socSawtooth.png)
 
-### 5.2. İterasyon Bazlı Yakınsama Eğrileri
+### 6.2. İterasyon Bazlı Yakınsama Eğrileri
 
 ![GA ve PSO Yakınsama Eğrileri](docs/images/convergenceCurve.png)
 
-### 5.3. Çoklu Güzergah Karşılaştırma Tablosu
+### 6.3. Çoklu Güzergah Karşılaştırma Tablosu
 
 | Güzergah | Aday İstasyon | GA Toplam Süre (dk) | GA Durak | GA Süre (sn) | PSO Toplam Süre (dk) | PSO Durak | PSO Süre (sn) | Kazanan |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -143,7 +157,7 @@ Her iki algoritmanın da bataryayı `%10` alt sınırının üzerinde tuttuğu v
 
 ---
 
-## 📁 6. Klasör Yapısı
+## 📁 7. Klasör Yapısı
 
 ```text
 VoltRoute/
@@ -161,7 +175,7 @@ VoltRoute/
 
 ---
 
-## 🚀 7. Kurulum ve Çalıştırma
+## 🚀 8. Kurulum ve Çalıştırma
 
 ```bash
 # 1. Depoyu klonlayın
