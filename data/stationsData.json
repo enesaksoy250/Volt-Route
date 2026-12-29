@@ -1,0 +1,1736 @@
+{
+  "roadFactor": 1.2,
+  "cities": [
+    {
+      "city": "Adana",
+      "name": "Adana Merkez",
+      "lat": 37.0,
+      "lon": 35.3213
+    },
+    {
+      "city": "Adıyaman",
+      "name": "Adıyaman Merkez",
+      "lat": 37.7648,
+      "lon": 38.2786
+    },
+    {
+      "city": "Afyonkarahisar",
+      "name": "Afyonkarahisar Merkez",
+      "lat": 38.7569,
+      "lon": 30.5387
+    },
+    {
+      "city": "Ağrı",
+      "name": "Ağrı Merkez",
+      "lat": 39.7191,
+      "lon": 43.0503
+    },
+    {
+      "city": "Aksaray",
+      "name": "Aksaray Merkez",
+      "lat": 38.3687,
+      "lon": 34.037
+    },
+    {
+      "city": "Amasya",
+      "name": "Amasya Merkez",
+      "lat": 40.6499,
+      "lon": 35.8353
+    },
+    {
+      "city": "Ankara",
+      "name": "Ankara Merkez",
+      "lat": 39.9208,
+      "lon": 32.8541
+    },
+    {
+      "city": "Antalya",
+      "name": "Antalya Merkez",
+      "lat": 36.8969,
+      "lon": 30.7133
+    },
+    {
+      "city": "Ardahan",
+      "name": "Ardahan Merkez",
+      "lat": 41.1105,
+      "lon": 42.7022
+    },
+    {
+      "city": "Artvin",
+      "name": "Artvin Merkez",
+      "lat": 41.1828,
+      "lon": 41.8183
+    },
+    {
+      "city": "Aydın",
+      "name": "Aydın Merkez",
+      "lat": 37.856,
+      "lon": 27.8416
+    },
+    {
+      "city": "Balıkesir",
+      "name": "Balıkesir Merkez",
+      "lat": 39.6484,
+      "lon": 27.8826
+    },
+    {
+      "city": "Bartın",
+      "name": "Bartın Merkez",
+      "lat": 41.6344,
+      "lon": 32.3375
+    },
+    {
+      "city": "Batman",
+      "name": "Batman Merkez",
+      "lat": 37.8812,
+      "lon": 41.1351
+    },
+    {
+      "city": "Bayburt",
+      "name": "Bayburt Merkez",
+      "lat": 40.2552,
+      "lon": 40.2249
+    },
+    {
+      "city": "Bilecik",
+      "name": "Bilecik Merkez",
+      "lat": 40.1419,
+      "lon": 29.9793
+    },
+    {
+      "city": "Bingöl",
+      "name": "Bingöl Merkez",
+      "lat": 38.8855,
+      "lon": 40.4966
+    },
+    {
+      "city": "Bitlis",
+      "name": "Bitlis Merkez",
+      "lat": 38.4006,
+      "lon": 42.1095
+    },
+    {
+      "city": "Bolu",
+      "name": "Bolu Merkez",
+      "lat": 40.7325,
+      "lon": 31.6082
+    },
+    {
+      "city": "Burdur",
+      "name": "Burdur Merkez",
+      "lat": 37.7203,
+      "lon": 30.2908
+    },
+    {
+      "city": "Bursa",
+      "name": "Bursa Merkez",
+      "lat": 40.1885,
+      "lon": 29.061
+    },
+    {
+      "city": "Çanakkale",
+      "name": "Çanakkale Merkez",
+      "lat": 40.1553,
+      "lon": 26.4142
+    },
+    {
+      "city": "Çankırı",
+      "name": "Çankırı Merkez",
+      "lat": 40.6013,
+      "lon": 33.6134
+    },
+    {
+      "city": "Çorum",
+      "name": "Çorum Merkez",
+      "lat": 40.5506,
+      "lon": 34.9556
+    },
+    {
+      "city": "Denizli",
+      "name": "Denizli Merkez",
+      "lat": 37.7765,
+      "lon": 29.0864
+    },
+    {
+      "city": "Diyarbakır",
+      "name": "Diyarbakır Merkez",
+      "lat": 37.9144,
+      "lon": 40.2306
+    },
+    {
+      "city": "Düzce",
+      "name": "Düzce Merkez",
+      "lat": 40.8438,
+      "lon": 31.1565
+    },
+    {
+      "city": "Edirne",
+      "name": "Edirne Merkez",
+      "lat": 41.6771,
+      "lon": 26.5557
+    },
+    {
+      "city": "Elazığ",
+      "name": "Elazığ Merkez",
+      "lat": 38.681,
+      "lon": 39.2264
+    },
+    {
+      "city": "Erzincan",
+      "name": "Erzincan Merkez",
+      "lat": 39.75,
+      "lon": 39.5
+    },
+    {
+      "city": "Erzurum",
+      "name": "Erzurum Merkez",
+      "lat": 39.9043,
+      "lon": 41.2679
+    },
+    {
+      "city": "Eskişehir",
+      "name": "Eskişehir Merkez",
+      "lat": 39.7667,
+      "lon": 30.5256
+    },
+    {
+      "city": "Gaziantep",
+      "name": "Gaziantep Merkez",
+      "lat": 37.0662,
+      "lon": 37.3833
+    },
+    {
+      "city": "Giresun",
+      "name": "Giresun Merkez",
+      "lat": 40.9128,
+      "lon": 38.3895
+    },
+    {
+      "city": "Gümüşhane",
+      "name": "Gümüşhane Merkez",
+      "lat": 40.4603,
+      "lon": 39.4814
+    },
+    {
+      "city": "Hakkari",
+      "name": "Hakkari Merkez",
+      "lat": 37.5833,
+      "lon": 43.7333
+    },
+    {
+      "city": "Hatay",
+      "name": "Hatay Merkez",
+      "lat": 36.2021,
+      "lon": 36.1604
+    },
+    {
+      "city": "Iğdır",
+      "name": "Iğdır Merkez",
+      "lat": 39.9167,
+      "lon": 44.0333
+    },
+    {
+      "city": "Isparta",
+      "name": "Isparta Merkez",
+      "lat": 37.7648,
+      "lon": 30.5566
+    },
+    {
+      "city": "İstanbul",
+      "name": "İstanbul Merkez",
+      "lat": 40.9903,
+      "lon": 29.0297
+    },
+    {
+      "city": "İzmir",
+      "name": "İzmir Merkez",
+      "lat": 38.4192,
+      "lon": 27.1287
+    },
+    {
+      "city": "Kahramanmaraş",
+      "name": "Kahramanmaraş Merkez",
+      "lat": 37.5858,
+      "lon": 36.9371
+    },
+    {
+      "city": "Karabük",
+      "name": "Karabük Merkez",
+      "lat": 41.2061,
+      "lon": 32.6204
+    },
+    {
+      "city": "Karaman",
+      "name": "Karaman Merkez",
+      "lat": 37.1759,
+      "lon": 33.2287
+    },
+    {
+      "city": "Kars",
+      "name": "Kars Merkez",
+      "lat": 40.6013,
+      "lon": 43.0975
+    },
+    {
+      "city": "Kastamonu",
+      "name": "Kastamonu Merkez",
+      "lat": 41.3887,
+      "lon": 33.7827
+    },
+    {
+      "city": "Kayseri",
+      "name": "Kayseri Merkez",
+      "lat": 38.7312,
+      "lon": 35.4787
+    },
+    {
+      "city": "Kırıkkale",
+      "name": "Kırıkkale Merkez",
+      "lat": 39.8468,
+      "lon": 33.5153
+    },
+    {
+      "city": "Kırklareli",
+      "name": "Kırklareli Merkez",
+      "lat": 41.7333,
+      "lon": 27.2167
+    },
+    {
+      "city": "Kırşehir",
+      "name": "Kırşehir Merkez",
+      "lat": 39.1425,
+      "lon": 34.1709
+    },
+    {
+      "city": "Kilis",
+      "name": "Kilis Merkez",
+      "lat": 36.7184,
+      "lon": 37.1212
+    },
+    {
+      "city": "Kocaeli",
+      "name": "Kocaeli Merkez",
+      "lat": 40.7654,
+      "lon": 29.9408
+    },
+    {
+      "city": "Konya",
+      "name": "Konya Merkez",
+      "lat": 37.8746,
+      "lon": 32.4932
+    },
+    {
+      "city": "Kütahya",
+      "name": "Kütahya Merkez",
+      "lat": 39.4242,
+      "lon": 29.9833
+    },
+    {
+      "city": "Malatya",
+      "name": "Malatya Merkez",
+      "lat": 38.3552,
+      "lon": 38.3095
+    },
+    {
+      "city": "Manisa",
+      "name": "Manisa Merkez",
+      "lat": 38.6191,
+      "lon": 27.4289
+    },
+    {
+      "city": "Mardin",
+      "name": "Mardin Merkez",
+      "lat": 37.3212,
+      "lon": 40.7245
+    },
+    {
+      "city": "Mersin",
+      "name": "Mersin Merkez",
+      "lat": 36.8121,
+      "lon": 34.6415
+    },
+    {
+      "city": "Muğla",
+      "name": "Muğla Merkez",
+      "lat": 37.2153,
+      "lon": 28.3636
+    },
+    {
+      "city": "Muş",
+      "name": "Muş Merkez",
+      "lat": 38.7432,
+      "lon": 41.5064
+    },
+    {
+      "city": "Nevşehir",
+      "name": "Nevşehir Merkez",
+      "lat": 38.6244,
+      "lon": 34.7239
+    },
+    {
+      "city": "Niğde",
+      "name": "Niğde Merkez",
+      "lat": 37.9667,
+      "lon": 34.6833
+    },
+    {
+      "city": "Ordu",
+      "name": "Ordu Merkez",
+      "lat": 40.9839,
+      "lon": 37.8764
+    },
+    {
+      "city": "Osmaniye",
+      "name": "Osmaniye Merkez",
+      "lat": 37.0742,
+      "lon": 36.2478
+    },
+    {
+      "city": "Rize",
+      "name": "Rize Merkez",
+      "lat": 41.0201,
+      "lon": 40.5234
+    },
+    {
+      "city": "Sakarya",
+      "name": "Sakarya Merkez",
+      "lat": 40.7569,
+      "lon": 30.3781
+    },
+    {
+      "city": "Samsun",
+      "name": "Samsun Merkez",
+      "lat": 41.2867,
+      "lon": 36.33
+    },
+    {
+      "city": "Şanlıurfa",
+      "name": "Şanlıurfa Merkez",
+      "lat": 37.1591,
+      "lon": 38.7969
+    },
+    {
+      "city": "Siirt",
+      "name": "Siirt Merkez",
+      "lat": 37.9333,
+      "lon": 41.95
+    },
+    {
+      "city": "Sinop",
+      "name": "Sinop Merkez",
+      "lat": 42.0231,
+      "lon": 35.1531
+    },
+    {
+      "city": "Sivas",
+      "name": "Sivas Merkez",
+      "lat": 39.7477,
+      "lon": 37.0179
+    },
+    {
+      "city": "Şırnak",
+      "name": "Şırnak Merkez",
+      "lat": 37.5164,
+      "lon": 42.4611
+    },
+    {
+      "city": "Tekirdağ",
+      "name": "Tekirdağ Merkez",
+      "lat": 40.9833,
+      "lon": 27.5167
+    },
+    {
+      "city": "Tokat",
+      "name": "Tokat Merkez",
+      "lat": 40.3167,
+      "lon": 36.55
+    },
+    {
+      "city": "Trabzon",
+      "name": "Trabzon Merkez",
+      "lat": 41.0015,
+      "lon": 39.7178
+    },
+    {
+      "city": "Tunceli",
+      "name": "Tunceli Merkez",
+      "lat": 39.1079,
+      "lon": 39.5401
+    },
+    {
+      "city": "Uşak",
+      "name": "Uşak Merkez",
+      "lat": 38.6823,
+      "lon": 29.4082
+    },
+    {
+      "city": "Van",
+      "name": "Van Merkez",
+      "lat": 38.4891,
+      "lon": 43.4089
+    },
+    {
+      "city": "Yalova",
+      "name": "Yalova Merkez",
+      "lat": 40.65,
+      "lon": 29.2667
+    },
+    {
+      "city": "Yozgat",
+      "name": "Yozgat Merkez",
+      "lat": 39.8181,
+      "lon": 34.8147
+    },
+    {
+      "city": "Zonguldak",
+      "name": "Zonguldak Merkez",
+      "lat": 41.4564,
+      "lon": 31.7987
+    }
+  ],
+  "stations": [
+    {
+      "stationId": "ST-01",
+      "name": "ZES Burdur Özdilek",
+      "city": "Burdur",
+      "operator": "ZES",
+      "lat": 37.7203,
+      "lon": 30.2908,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-02",
+      "name": "Eşarj Keçiborlu Dinlenme",
+      "city": "Isparta",
+      "operator": "Eşarj",
+      "lat": 37.9436,
+      "lon": 30.3025,
+      "powerKw": 120,
+      "queueWaitMinutes": 2,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-03",
+      "name": "Trugo Dinar Kavşağı",
+      "city": "Afyonkarahisar",
+      "operator": "Trugo",
+      "lat": 38.065,
+      "lon": 30.1658,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-04",
+      "name": "ZES Sandıklı Termal",
+      "city": "Afyonkarahisar",
+      "operator": "ZES",
+      "lat": 38.4648,
+      "lon": 30.2689,
+      "powerKw": 120,
+      "queueWaitMinutes": 4,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-05",
+      "name": "Trugo Afyonkarahisar Afium",
+      "city": "Afyonkarahisar",
+      "operator": "Trugo",
+      "lat": 38.7569,
+      "lon": 30.5387,
+      "powerKw": 300,
+      "queueWaitMinutes": 15,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-06",
+      "name": "Eşarj Afyon Park",
+      "city": "Afyonkarahisar",
+      "operator": "Eşarj",
+      "lat": 38.778,
+      "lon": 30.512,
+      "powerKw": 180,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-07",
+      "name": "Voltrun İhsaniye Geçidi",
+      "city": "Afyonkarahisar",
+      "operator": "Voltrun",
+      "lat": 39.0305,
+      "lon": 30.415,
+      "powerKw": 60,
+      "queueWaitMinutes": 0,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-08",
+      "name": "ZES Kütahya Sera AVM",
+      "city": "Kütahya",
+      "operator": "ZES",
+      "lat": 39.4242,
+      "lon": 29.9833,
+      "powerKw": 180,
+      "queueWaitMinutes": 10,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-09",
+      "name": "Trugo Kütahya Çevre Yolu",
+      "city": "Kütahya",
+      "operator": "Trugo",
+      "lat": 39.448,
+      "lon": 30.015,
+      "powerKw": 300,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-10",
+      "name": "Eşarj Bozüyük Sarar",
+      "city": "Bilecik",
+      "operator": "Eşarj",
+      "lat": 39.9078,
+      "lon": 30.0367,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-11",
+      "name": "ZES Bilecik Merkez",
+      "city": "Bilecik",
+      "operator": "ZES",
+      "lat": 40.1419,
+      "lon": 29.9793,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-12",
+      "name": "Trugo Osmaneli Dinlenme",
+      "city": "Bilecik",
+      "operator": "Trugo",
+      "lat": 40.3583,
+      "lon": 30.0131,
+      "powerKw": 300,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-13",
+      "name": "ZES Pamukova Otoyol",
+      "city": "Sakarya",
+      "operator": "ZES",
+      "lat": 40.5094,
+      "lon": 30.1656,
+      "powerKw": 180,
+      "queueWaitMinutes": 9,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-14",
+      "name": "Trugo Sapanca Berceste",
+      "city": "Sakarya",
+      "operator": "Trugo",
+      "lat": 40.6914,
+      "lon": 30.2672,
+      "powerKw": 300,
+      "queueWaitMinutes": 18,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-15",
+      "name": "Eşarj İzmit Symbol AVM",
+      "city": "Kocaeli",
+      "operator": "Eşarj",
+      "lat": 40.7654,
+      "lon": 29.9408,
+      "powerKw": 180,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-16",
+      "name": "ZES Körfez Otoyol Kuzey",
+      "city": "Kocaeli",
+      "operator": "ZES",
+      "lat": 40.776,
+      "lon": 29.742,
+      "powerKw": 120,
+      "queueWaitMinutes": 4,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-17",
+      "name": "Trugo Gebze Center",
+      "city": "Kocaeli",
+      "operator": "Trugo",
+      "lat": 40.8028,
+      "lon": 29.4307,
+      "powerKw": 300,
+      "queueWaitMinutes": 12,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-18",
+      "name": "Eşarj Viaport Kurtköy",
+      "city": "İstanbul",
+      "operator": "Eşarj",
+      "lat": 40.9355,
+      "lon": 29.315,
+      "powerKw": 180,
+      "queueWaitMinutes": 10,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-19",
+      "name": "ZES Kemalpaşa Otoyol",
+      "city": "İzmir",
+      "operator": "ZES",
+      "lat": 38.4265,
+      "lon": 27.417,
+      "powerKw": 180,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-20",
+      "name": "Trugo Turgutlu Park",
+      "city": "Manisa",
+      "operator": "Trugo",
+      "lat": 38.495,
+      "lon": 27.705,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-21",
+      "name": "Eşarj Salihli Festiva",
+      "city": "Manisa",
+      "operator": "Eşarj",
+      "lat": 38.4831,
+      "lon": 28.1394,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-22",
+      "name": "ZES Kula Dinlenme Tesisleri",
+      "city": "Manisa",
+      "operator": "ZES",
+      "lat": 38.5453,
+      "lon": 28.6458,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-23",
+      "name": "Trugo Uşak Karun AVM",
+      "city": "Uşak",
+      "operator": "Trugo",
+      "lat": 38.6823,
+      "lon": 29.4082,
+      "powerKw": 300,
+      "queueWaitMinutes": 11,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-24",
+      "name": "Eşarj Uşak Festiva",
+      "city": "Uşak",
+      "operator": "Eşarj",
+      "lat": 38.671,
+      "lon": 29.442,
+      "powerKw": 180,
+      "queueWaitMinutes": 4,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-25",
+      "name": "Voltrun Banaz Kavşağı",
+      "city": "Uşak",
+      "operator": "Voltrun",
+      "lat": 38.7405,
+      "lon": 29.752,
+      "powerKw": 60,
+      "queueWaitMinutes": 0,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-26",
+      "name": "ZES Dumlupınar Dinlenme",
+      "city": "Kütahya",
+      "operator": "ZES",
+      "lat": 38.853,
+      "lon": 29.978,
+      "powerKw": 120,
+      "queueWaitMinutes": 2,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-27",
+      "name": "ZES Bayat Geçidi",
+      "city": "Afyonkarahisar",
+      "operator": "ZES",
+      "lat": 38.983,
+      "lon": 30.925,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-28",
+      "name": "Trugo Emirdağ Otoyol",
+      "city": "Afyonkarahisar",
+      "operator": "Trugo",
+      "lat": 39.0197,
+      "lon": 31.15,
+      "powerKw": 300,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-29",
+      "name": "ZES Sivrihisar Başkent",
+      "city": "Eskişehir",
+      "operator": "ZES",
+      "lat": 39.4503,
+      "lon": 31.5378,
+      "powerKw": 180,
+      "queueWaitMinutes": 9,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-30",
+      "name": "Trugo Polatlı Kartaltepe",
+      "city": "Ankara",
+      "operator": "Trugo",
+      "lat": 39.5842,
+      "lon": 32.1472,
+      "powerKw": 300,
+      "queueWaitMinutes": 10,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-31",
+      "name": "Eşarj Temelli Dinlenme",
+      "city": "Ankara",
+      "operator": "Eşarj",
+      "lat": 39.726,
+      "lon": 32.426,
+      "powerKw": 180,
+      "queueWaitMinutes": 4,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-32",
+      "name": "ZES Yaşamkent Çankaya",
+      "city": "Ankara",
+      "operator": "ZES",
+      "lat": 39.882,
+      "lon": 32.681,
+      "powerKw": 120,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-33",
+      "name": "Eşarj Hendek Otoyol",
+      "city": "Sakarya",
+      "operator": "Eşarj",
+      "lat": 40.799,
+      "lon": 30.748,
+      "powerKw": 180,
+      "queueWaitMinutes": 4,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-34",
+      "name": "ZES Düzce Türsan Tesisleri",
+      "city": "Düzce",
+      "operator": "ZES",
+      "lat": 40.8438,
+      "lon": 31.1565,
+      "powerKw": 180,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-35",
+      "name": "Trugo Kaynaşlı Bolu Dağı",
+      "city": "Düzce",
+      "operator": "Trugo",
+      "lat": 40.774,
+      "lon": 31.309,
+      "powerKw": 300,
+      "queueWaitMinutes": 12,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-36",
+      "name": "Eşarj Bolu Highway Outlet",
+      "city": "Bolu",
+      "operator": "Eşarj",
+      "lat": 40.735,
+      "lon": 31.495,
+      "powerKw": 180,
+      "queueWaitMinutes": 14,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-37",
+      "name": "ZES Bolu Merkez",
+      "city": "Bolu",
+      "operator": "ZES",
+      "lat": 40.7325,
+      "lon": 31.6082,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-38",
+      "name": "Trugo Yeniçağa Otoyol",
+      "city": "Bolu",
+      "operator": "Trugo",
+      "lat": 40.771,
+      "lon": 32.033,
+      "powerKw": 300,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-39",
+      "name": "Voltrun Gerede Kavşağı",
+      "city": "Bolu",
+      "operator": "Voltrun",
+      "lat": 40.8,
+      "lon": 32.198,
+      "powerKw": 60,
+      "queueWaitMinutes": 0,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-40",
+      "name": "ZES Çamlıdere Dinlenme",
+      "city": "Ankara",
+      "operator": "ZES",
+      "lat": 40.489,
+      "lon": 32.475,
+      "powerKw": 120,
+      "queueWaitMinutes": 2,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-41",
+      "name": "Trugo Kızılcahamam Soğuksu",
+      "city": "Ankara",
+      "operator": "Trugo",
+      "lat": 40.4714,
+      "lon": 32.6511,
+      "powerKw": 300,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-42",
+      "name": "Eşarj Kahramankazan Otoyol",
+      "city": "Ankara",
+      "operator": "Eşarj",
+      "lat": 40.2315,
+      "lon": 32.683,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-43",
+      "name": "ZES Batıkent Atlantis",
+      "city": "Ankara",
+      "operator": "ZES",
+      "lat": 39.972,
+      "lon": 32.728,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-44",
+      "name": "ZES Bursa Nilüfer Özlüce",
+      "city": "Bursa",
+      "operator": "ZES",
+      "lat": 40.221,
+      "lon": 28.902,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-45",
+      "name": "Trugo Susurluk Dinlenme",
+      "city": "Balıkesir",
+      "operator": "Trugo",
+      "lat": 39.9136,
+      "lon": 28.1578,
+      "powerKw": 300,
+      "queueWaitMinutes": 9,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-46",
+      "name": "Eşarj Balıkesir 10 Burda",
+      "city": "Balıkesir",
+      "operator": "Eşarj",
+      "lat": 39.6484,
+      "lon": 27.8826,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-47",
+      "name": "Trugo Akhisar Otoyol",
+      "city": "Manisa",
+      "operator": "Trugo",
+      "lat": 38.9185,
+      "lon": 27.8367,
+      "powerKw": 300,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-48",
+      "name": "ZES Eskişehir Espark",
+      "city": "Eskişehir",
+      "operator": "ZES",
+      "lat": 39.7825,
+      "lon": 30.511,
+      "powerKw": 180,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-49",
+      "name": "Trugo Eskişehir Çevre Yolu",
+      "city": "Eskişehir",
+      "operator": "Trugo",
+      "lat": 39.752,
+      "lon": 30.582,
+      "powerKw": 300,
+      "queueWaitMinutes": 4,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-50",
+      "name": "Trugo Adana Merkez Park",
+      "city": "Adana",
+      "operator": "Trugo",
+      "lat": 37.008,
+      "lon": 35.3293,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-51",
+      "name": "ZES Adıyaman Merkez Park",
+      "city": "Adıyaman",
+      "operator": "ZES",
+      "lat": 37.7728,
+      "lon": 38.2866,
+      "powerKw": 180,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-52",
+      "name": "ZES Ağrı Merkez Park",
+      "city": "Ağrı",
+      "operator": "ZES",
+      "lat": 39.7271,
+      "lon": 43.0583,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-53",
+      "name": "Trugo Aksaray Merkez Park",
+      "city": "Aksaray",
+      "operator": "Trugo",
+      "lat": 38.3767,
+      "lon": 34.045,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-54",
+      "name": "Trugo Amasya Merkez Park",
+      "city": "Amasya",
+      "operator": "Trugo",
+      "lat": 40.6579,
+      "lon": 35.8433,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-55",
+      "name": "Eşarj Antalya Merkez Park",
+      "city": "Antalya",
+      "operator": "Eşarj",
+      "lat": 36.9049,
+      "lon": 30.7213,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-56",
+      "name": "ZES Ardahan Merkez Park",
+      "city": "Ardahan",
+      "operator": "ZES",
+      "lat": 41.1185,
+      "lon": 42.7102,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-57",
+      "name": "Trugo Artvin Merkez Park",
+      "city": "Artvin",
+      "operator": "Trugo",
+      "lat": 41.1908,
+      "lon": 41.8263,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-58",
+      "name": "Trugo Aydın Merkez Park",
+      "city": "Aydın",
+      "operator": "Trugo",
+      "lat": 37.864,
+      "lon": 27.8496,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-59",
+      "name": "Eşarj Bartın Merkez Park",
+      "city": "Bartın",
+      "operator": "Eşarj",
+      "lat": 41.6424,
+      "lon": 32.3455,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-60",
+      "name": "ZES Batman Merkez Park",
+      "city": "Batman",
+      "operator": "ZES",
+      "lat": 37.8892,
+      "lon": 41.1431,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-61",
+      "name": "Trugo Bayburt Merkez Park",
+      "city": "Bayburt",
+      "operator": "Trugo",
+      "lat": 40.2632,
+      "lon": 40.2329,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-62",
+      "name": "ZES Bingöl Merkez Park",
+      "city": "Bingöl",
+      "operator": "ZES",
+      "lat": 38.8935,
+      "lon": 40.5046,
+      "powerKw": 180,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-63",
+      "name": "Eşarj Bitlis Merkez Park",
+      "city": "Bitlis",
+      "operator": "Eşarj",
+      "lat": 38.4086,
+      "lon": 42.1175,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-64",
+      "name": "ZES Çanakkale Merkez Park",
+      "city": "Çanakkale",
+      "operator": "ZES",
+      "lat": 40.1633,
+      "lon": 26.4222,
+      "powerKw": 180,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-65",
+      "name": "Eşarj Çankırı Merkez Park",
+      "city": "Çankırı",
+      "operator": "Eşarj",
+      "lat": 40.6093,
+      "lon": 33.6214,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-66",
+      "name": "ZES Çorum Merkez Park",
+      "city": "Çorum",
+      "operator": "ZES",
+      "lat": 40.5586,
+      "lon": 34.9636,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-67",
+      "name": "Trugo Denizli Merkez Park",
+      "city": "Denizli",
+      "operator": "Trugo",
+      "lat": 37.7845,
+      "lon": 29.0944,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-68",
+      "name": "Trugo Diyarbakır Merkez Park",
+      "city": "Diyarbakır",
+      "operator": "Trugo",
+      "lat": 37.9224,
+      "lon": 40.2386,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-69",
+      "name": "Eşarj Edirne Merkez Park",
+      "city": "Edirne",
+      "operator": "Eşarj",
+      "lat": 41.6851,
+      "lon": 26.5637,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-70",
+      "name": "ZES Elazığ Merkez Park",
+      "city": "Elazığ",
+      "operator": "ZES",
+      "lat": 38.689,
+      "lon": 39.2344,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-71",
+      "name": "Trugo Erzincan Merkez Park",
+      "city": "Erzincan",
+      "operator": "Trugo",
+      "lat": 39.758,
+      "lon": 39.508,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-72",
+      "name": "Trugo Erzurum Merkez Park",
+      "city": "Erzurum",
+      "operator": "Trugo",
+      "lat": 39.9123,
+      "lon": 41.2759,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-73",
+      "name": "Eşarj Gaziantep Merkez Park",
+      "city": "Gaziantep",
+      "operator": "Eşarj",
+      "lat": 37.0742,
+      "lon": 37.3913,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-74",
+      "name": "ZES Giresun Merkez Park",
+      "city": "Giresun",
+      "operator": "ZES",
+      "lat": 40.9208,
+      "lon": 38.3975,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-75",
+      "name": "Trugo Gümüşhane Merkez Park",
+      "city": "Gümüşhane",
+      "operator": "Trugo",
+      "lat": 40.4683,
+      "lon": 39.4894,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-76",
+      "name": "Trugo Hakkari Merkez Park",
+      "city": "Hakkari",
+      "operator": "Trugo",
+      "lat": 37.5913,
+      "lon": 43.7413,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-77",
+      "name": "ZES Hatay Merkez Park",
+      "city": "Hatay",
+      "operator": "ZES",
+      "lat": 36.2101,
+      "lon": 36.1684,
+      "powerKw": 180,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-78",
+      "name": "Eşarj Iğdır Merkez Park",
+      "city": "Iğdır",
+      "operator": "Eşarj",
+      "lat": 39.9247,
+      "lon": 44.0413,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-79",
+      "name": "ZES Kahramanmaraş Merkez Park",
+      "city": "Kahramanmaraş",
+      "operator": "ZES",
+      "lat": 37.5938,
+      "lon": 36.9451,
+      "powerKw": 180,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-80",
+      "name": "Eşarj Karabük Merkez Park",
+      "city": "Karabük",
+      "operator": "Eşarj",
+      "lat": 41.2141,
+      "lon": 32.6284,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-81",
+      "name": "ZES Karaman Merkez Park",
+      "city": "Karaman",
+      "operator": "ZES",
+      "lat": 37.1839,
+      "lon": 33.2367,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-82",
+      "name": "Trugo Kars Merkez Park",
+      "city": "Kars",
+      "operator": "Trugo",
+      "lat": 40.6093,
+      "lon": 43.1055,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-83",
+      "name": "Trugo Kastamonu Merkez Park",
+      "city": "Kastamonu",
+      "operator": "Trugo",
+      "lat": 41.3967,
+      "lon": 33.7907,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-84",
+      "name": "ZES Kayseri Merkez Park",
+      "city": "Kayseri",
+      "operator": "ZES",
+      "lat": 38.7392,
+      "lon": 35.4867,
+      "powerKw": 180,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-85",
+      "name": "Eşarj Kırıkkale Merkez Park",
+      "city": "Kırıkkale",
+      "operator": "Eşarj",
+      "lat": 39.8548,
+      "lon": 33.5233,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-86",
+      "name": "ZES Kırklareli Merkez Park",
+      "city": "Kırklareli",
+      "operator": "ZES",
+      "lat": 41.7413,
+      "lon": 27.2247,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-87",
+      "name": "Trugo Kırşehir Merkez Park",
+      "city": "Kırşehir",
+      "operator": "Trugo",
+      "lat": 39.1505,
+      "lon": 34.1789,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-88",
+      "name": "Trugo Kilis Merkez Park",
+      "city": "Kilis",
+      "operator": "Trugo",
+      "lat": 36.7264,
+      "lon": 37.1292,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-89",
+      "name": "Eşarj Konya Merkez Park",
+      "city": "Konya",
+      "operator": "Eşarj",
+      "lat": 37.8826,
+      "lon": 32.5012,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-90",
+      "name": "Trugo Malatya Merkez Park",
+      "city": "Malatya",
+      "operator": "Trugo",
+      "lat": 38.3632,
+      "lon": 38.3175,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-91",
+      "name": "ZES Mardin Merkez Park",
+      "city": "Mardin",
+      "operator": "ZES",
+      "lat": 37.3292,
+      "lon": 40.7325,
+      "powerKw": 180,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-92",
+      "name": "Eşarj Mersin Merkez Park",
+      "city": "Mersin",
+      "operator": "Eşarj",
+      "lat": 36.8201,
+      "lon": 34.6495,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-93",
+      "name": "ZES Muğla Merkez Park",
+      "city": "Muğla",
+      "operator": "ZES",
+      "lat": 37.2233,
+      "lon": 28.3716,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-94",
+      "name": "Trugo Muş Merkez Park",
+      "city": "Muş",
+      "operator": "Trugo",
+      "lat": 38.7512,
+      "lon": 41.5144,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-95",
+      "name": "Trugo Nevşehir Merkez Park",
+      "city": "Nevşehir",
+      "operator": "Trugo",
+      "lat": 38.6324,
+      "lon": 34.7319,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-96",
+      "name": "ZES Niğde Merkez Park",
+      "city": "Niğde",
+      "operator": "ZES",
+      "lat": 37.9747,
+      "lon": 34.6913,
+      "powerKw": 180,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-97",
+      "name": "Eşarj Ordu Merkez Park",
+      "city": "Ordu",
+      "operator": "Eşarj",
+      "lat": 40.9919,
+      "lon": 37.8844,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-98",
+      "name": "ZES Osmaniye Merkez Park",
+      "city": "Osmaniye",
+      "operator": "ZES",
+      "lat": 37.0822,
+      "lon": 36.2558,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-99",
+      "name": "Trugo Rize Merkez Park",
+      "city": "Rize",
+      "operator": "Trugo",
+      "lat": 41.0281,
+      "lon": 40.5314,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-100",
+      "name": "ZES Samsun Merkez Park",
+      "city": "Samsun",
+      "operator": "ZES",
+      "lat": 41.2947,
+      "lon": 36.338,
+      "powerKw": 180,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-101",
+      "name": "Eşarj Şanlıurfa Merkez Park",
+      "city": "Şanlıurfa",
+      "operator": "Eşarj",
+      "lat": 37.1671,
+      "lon": 38.8049,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-102",
+      "name": "ZES Siirt Merkez Park",
+      "city": "Siirt",
+      "operator": "ZES",
+      "lat": 37.9413,
+      "lon": 41.958,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-103",
+      "name": "Trugo Sinop Merkez Park",
+      "city": "Sinop",
+      "operator": "Trugo",
+      "lat": 42.0311,
+      "lon": 35.1611,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-104",
+      "name": "Trugo Sivas Merkez Park",
+      "city": "Sivas",
+      "operator": "Trugo",
+      "lat": 39.7557,
+      "lon": 37.0259,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-105",
+      "name": "ZES Şırnak Merkez Park",
+      "city": "Şırnak",
+      "operator": "ZES",
+      "lat": 37.5244,
+      "lon": 42.4691,
+      "powerKw": 180,
+      "queueWaitMinutes": 6,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-106",
+      "name": "Eşarj Tekirdağ Merkez Park",
+      "city": "Tekirdağ",
+      "operator": "Eşarj",
+      "lat": 40.9913,
+      "lon": 27.5247,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-107",
+      "name": "ZES Tokat Merkez Park",
+      "city": "Tokat",
+      "operator": "ZES",
+      "lat": 40.3247,
+      "lon": 36.558,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-108",
+      "name": "Trugo Trabzon Merkez Park",
+      "city": "Trabzon",
+      "operator": "Trugo",
+      "lat": 41.0095,
+      "lon": 39.7258,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-109",
+      "name": "Trugo Tunceli Merkez Park",
+      "city": "Tunceli",
+      "operator": "Trugo",
+      "lat": 39.1159,
+      "lon": 39.5481,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-110",
+      "name": "Eşarj Van Merkez Park",
+      "city": "Van",
+      "operator": "Eşarj",
+      "lat": 38.4971,
+      "lon": 43.4169,
+      "powerKw": 180,
+      "queueWaitMinutes": 5,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-111",
+      "name": "ZES Yalova Merkez Park",
+      "city": "Yalova",
+      "operator": "ZES",
+      "lat": 40.658,
+      "lon": 29.2747,
+      "powerKw": 120,
+      "queueWaitMinutes": 3,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-112",
+      "name": "Trugo Yozgat Merkez Park",
+      "city": "Yozgat",
+      "operator": "Trugo",
+      "lat": 39.8261,
+      "lon": 34.8227,
+      "powerKw": 180,
+      "queueWaitMinutes": 7,
+      "nodeType": "station"
+    },
+    {
+      "stationId": "ST-113",
+      "name": "Trugo Zonguldak Merkez Park",
+      "city": "Zonguldak",
+      "operator": "Trugo",
+      "lat": 41.4644,
+      "lon": 31.8067,
+      "powerKw": 300,
+      "queueWaitMinutes": 8,
+      "nodeType": "station"
+    }
+  ]
+}
